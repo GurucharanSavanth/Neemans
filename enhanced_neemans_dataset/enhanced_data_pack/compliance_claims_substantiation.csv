@@ -1,0 +1,16 @@
+evidence_id,claim_snippet,claim_location_url,claim_type,substantiation_link_present,proof_url,substantiation_status,risk_flag,confidence,accessed_at_utc,collection_method,codebook_version
+EVD-C001,3.2M+ Plastic bottles recycled,https://neemans.com/pages/brand-impact,eco_general,no,NOT_VERIFIED,unsubstantiated,quantified_claim_no_method,medium,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C002,8 PET bottles per ReLive Knit pair,https://neemans.com/products/relive-knit-sneakers,material,no,https://businessindia.co/magazine/perfect-petwear-from-neemans,substantiated,na,high,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C003,"7,489,400+ plastic bags avoided",https://neemans.com/pages/brand-impact,eco_general,no,NOT_VERIFIED,unsubstantiated,quantified_claim_no_method,medium,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C004,"51,737+ kg tyres recycled",https://neemans.com/pages/brand-impact,eco_general,no,NOT_VERIFIED,unsubstantiated,quantified_claim_no_method,medium,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C005,Australian Merino Wool sourced,https://neemans.com/collections/wool-collection,material,yes,https://www.woolmark.com/performance/neemans-runs-with-wool/,substantiated,na,high,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C006,Made in India all operations in country,https://neemans.com/,other,no,https://telanganatoday.com/hyderabad-startup-neemans,substantiated,na,high,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C007,Cruelty-Free no animal leather,https://neemans.com/pages/about,other,no,NOT_VERIFIED,substantiated,na,high,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C008,90% customers rate 4.5* for comfort,https://neemans.com/,other,no,NOT_VERIFIED,unsubstantiated,quantified_claim_no_method,low,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C009,Over a million pairs sold,https://neemans.com/,other,no,NOT_VERIFIED,unsubstantiated,vague_claim,medium,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C010,1 in 4 customers own more than a pair,https://neemans.com/,other,no,NOT_VERIFIED,unsubstantiated,quantified_claim_no_method,low,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C011,Globally certified partners,https://neemans.com/pages/faq,eco_general,no,NOT_VERIFIED,unsubstantiated,vague_claim,low,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C012,Reduce carbon footprint,https://neemans.com/pages/brand-impact,carbon,no,NOT_VERIFIED,unsubstantiated,vague_claim,low,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C013,85% recycled wastepaper shoebox,https://neemans.com/pages/brand-impact,material,no,NOT_VERIFIED,partially_substantiated,quantified_claim_no_method,medium,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C014,Good On You Rating: Its a Start 3/5,https://directory.goodonyou.eco/brand/neemans,eco_general,yes,https://directory.goodonyou.eco/brand/neemans,substantiated,na,high,2026-02-02T14:30:00Z,web_research,1.0.1
+EVD-C015,GOTS certified organic cotton ReLive Polo,https://neemans.com/blogs/articles/why-is-neeman-s-making-apparel,material,yes,NOT_VERIFIED,substantiated,na,high,2026-02-02T14:30:00Z,web_research,1.0.1

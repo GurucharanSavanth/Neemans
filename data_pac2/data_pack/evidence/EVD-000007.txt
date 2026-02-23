@@ -1,0 +1,9 @@
+EVD-000007
+source_url: https://neemans.com/pages/faq
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Used PET bottles are collected, cleaned... converted into yarn... recycled tyre chips in the outsoles
+
+raw_note:
+FAQ describes PET-to-yarn process and recycled tyre chips use.

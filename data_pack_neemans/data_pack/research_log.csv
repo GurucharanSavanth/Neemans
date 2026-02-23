@@ -1,0 +1,6 @@
+attempt_id,dataset,what,result,url,accessed_at_utc
+RLG-001,ads_google_transparency,Open advertiser creatives list (India region),Failed (dynamic page not rendered).,https://adstransparency.google.com/advertiser/AR03355710656203456513?region=IN,2026-02-01T14:28:16+00:00
+RLG-002,ads_meta_library,"Open Meta Ad Library (IN, keyword neemans)",Failed (JS/login gated).,https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=IN&q=neemans&search_type=keyword_unordered,2026-02-01T14:28:16+00:00
+RLG-003,trends_india_timeseries,Open Google Trends Explore (IN competitor list),Tool returned error; timeseries not extracted.,https://trends.google.com/explore?geo=IN&gprop=web&q=campus%2Cpuma%2Cskechers%2Cbata%2Cwoodland%2Cparagon%2Cred%2520chief%2Cneemans,2026-02-01T14:28:16+00:00
+RLG-004,social_official_posts,Open Instagram posts (last 90 days) for @neemansofficial,Tool internal error accessing Instagram pages; only profile snippet captured via search.,https://www.instagram.com/neemansofficial/,2026-02-01T14:28:16+00:00
+RLG-005,privacy_cookie_policy,Open Neeman's privacy/cookie policy pages,Failed (HTTP 400 in this environment).,https://neemans.com/pages/privacy-policy,2026-02-01T14:28:16+00:00

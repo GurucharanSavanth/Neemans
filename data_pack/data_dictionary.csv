@@ -1,0 +1,22 @@
+column_name,definition,data_type,example
+evidence_id,Unique evidence identifier used across all datasets (EVD-000001...).,object,EVD-000001
+dataset,Dataset family (ads/trends/social/reviews/keywords/traffic/pricing/compliance/etc.).,object,pricing
+framework_tag,Framework context tag (PESTLE/SWOT/Porters/7Ps/ESG/ASCI/etc.).,object,7Ps
+insight_tag,,object,price_promo
+metric_name,"Name of the measured attribute (e.g., sale_price, bounce_rate).",object,site_offer
+metric_value,Raw value captured from source (numeric or text).,object,"Buy 2 Get 7%, Buy 3 Get 10"
+metric_unit,"Unit for metric_value (INR, %, count, text, date).",object,text
+entity_brand,,object,Neeman's
+entity_product_line,,object,
+geo,,object,IN
+platform,,object,NeemanSite
+source_url,URL where the datapoint was observed.,object,https://neemans.com/collections/men
+source_type,Tier1/Tier2/Tier3 per evidence reliability rubric.,object,Tier1
+accessed_at_utc,"When the source was accessed (UTC, ISO).",object,2026-02-01T14:28:16+00:00
+observed_at,"When the item occurred (e.g., article date) if available.",object,
+sample_method,,object,manual extract
+sample_size,,int64,1
+excerpt_or_note,,object,"Banner: Buy 2 Get 7%, Buy 3 Get 10 (men collection page)."
+sentiment,,object,
+confidence,High/medium/low with reason.,object,high
+researcher_comment,,object,Promo structure supports multi-pair basket building; impacts margin & AOV.

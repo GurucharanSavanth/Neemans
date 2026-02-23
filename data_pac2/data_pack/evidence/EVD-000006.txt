@@ -1,0 +1,9 @@
+EVD-000006
+source_url: https://neemans.com/pages/brand-impact
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Reduced Carbon Footprint by 7,489,400+
+
+raw_note:
+Brand Impact page shows numeric value but unit/method not visible in captured lines.

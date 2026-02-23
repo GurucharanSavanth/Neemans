@@ -1,0 +1,3 @@
+evidence_id,entity_brand,entity_product_line,metric_name,metric_value,metric_unit,geo,platform,source_url,accessed_at_utc,codebook_version
+EVD-000001,Neeman's,The Urban Riffs - White,sale_price,1999,INR,IN,Neeman's website,https://neemans.com/products/the-urban-riffs-white,2026-02-01T19:36:14+00:00,1.0.0
+EVD-000027,Woodland,men olive & black solid lace-ups,sale_price,2229,INR,IN,Woodland website,https://www.woodlandworldwide.com/product/men-olive-black-solid-lace-ups-SGC0S3035992A?dtsrc=web,2026-02-01T19:36:14+00:00,1.0.0

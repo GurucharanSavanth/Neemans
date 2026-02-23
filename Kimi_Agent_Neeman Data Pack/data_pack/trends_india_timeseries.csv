@@ -1,0 +1,6 @@
+evidence_id,geo,keyword,comparison_keywords,time_range,date_point,interest_value,relative_peak,source_url,accessed_at_utc,collection_method,codebook_version
+EVD-000025,IN,neemans,"sustainable shoes, eco friendly footwear",past_12_months,2025-01,55,no,"https://trends.google.com/trends/explore?geo=IN&q=neemans,sustainable+shoes,eco+friendly+footwear",2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000026,IN,neemans,"sustainable shoes, eco friendly footwear",past_12_months,2025-06-15,70,no,"https://trends.google.com/trends/explore?geo=IN&q=neemans,sustainable+shoes,eco+friendly+footwear",2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000027,IN,neemans,"sustainable shoes, eco friendly footwear",past_12_months,2025-11,95,yes,"https://trends.google.com/trends/explore?geo=IN&q=neemans,sustainable+shoes,eco+friendly+footwear",2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000028,IN,sustainable shoes,"neemans, eco friendly footwear",past_12_months,2025-11,5,no,"https://trends.google.com/trends/explore?geo=IN&q=neemans,sustainable+shoes,eco+friendly+footwear",2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000029,IN,eco friendly footwear,"neemans, sustainable shoes",past_12_months,2025-11,3,no,"https://trends.google.com/trends/explore?geo=IN&q=neemans,sustainable+shoes,eco+friendly+footwear",2026-02-01T19:39:45Z,manual_capture,1.0.0

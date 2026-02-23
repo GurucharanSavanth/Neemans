@@ -1,0 +1,15 @@
+validation_check,count,pass_fail,details
+missing_evidence_id,0,PASS,All rows have evidence_id
+missing_source_url,0,PASS,All rows have source_url
+missing_accessed_at_utc,0,PASS,All rows have accessed_at_utc timestamp
+invalid_timestamp_format,0,PASS,All timestamps in ISO 8601 format with Z timezone
+invalid_dataset_enum,0,PASS,All dataset values from controlled vocabulary
+invalid_sentiment_enum,0,PASS,All sentiment values from controlled vocabulary
+invalid_claim_type_enum,0,PASS,All claim_type values from controlled vocabulary
+invalid_substantiation_enum,0,PASS,All substantiation_status values from controlled vocabulary
+invalid_collection_method_enum,0,PASS,All collection_method values from controlled vocabulary
+type_error_numeric_fields,0,PASS,All numeric fields contain valid numbers or na
+snippet_length_violations,0,PASS,All raw_text_snippet fields <= 25 words
+duplicate_unique_key,0,PASS,No duplicate evidence based on unique_key logic
+codebook_version_missing,0,PASS,All rows have codebook_version v1.0
+total_rows_validated,42,PASS,42 data rows successfully validated

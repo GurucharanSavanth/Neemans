@@ -1,0 +1,36 @@
+field_name,definition,data_type,allowed_values,codebook_version
+evidence_id,Unique evidence identifier (EVD-000001...).,string,,1.0.0
+dataset,Dataset category enum.,string,ads|trends|social_official|social_nonofficial|reddit|reviews|keywords|traffic|pricing|compliance,1.0.0
+framework_tag,Label-only categorization (no analysis).,string,,1.0.0
+insight_tag,Label-only subcategorization (no analysis).,string,,1.0.0
+metric_name,Name of observed metric or text field.,string,,1.0.0
+metric_value,Observed metric value (normalized numeric where possible).,string,,1.0.0
+metric_unit,Unit for metric_value.,string,,1.0.0
+entity_brand,Brand/entity referenced.,string,,1.0.0
+entity_product_line,Product line / SKU name if applicable.,string,,1.0.0
+geo,"Geography/market (e.g., IN, Worldwide).",string,,1.0.0
+platform,Source platform/site.,string,,1.0.0
+source_url,Canonical source URL.,string,,1.0.0
+source_type,Tier1/Tier2/Tier3 per source quality rules.,string,,1.0.0
+accessed_at_utc,UTC timestamp when accessed (ISO 8601).,string,,1.0.0
+observed_at,Timestamp/date visible on content (ISO 8601) if available.,string,,1.0.0
+collection_method,Enum: official_export/api_pull/manual_capture/structured_sampling/tool_dashboard_capture.,string,,1.0.0
+sample_method,Sampling method used (census/top_by_relevance_recency/etc.).,string,,1.0.0
+sample_size,Sample size used for the item or extraction step.,string,,1.0.0
+raw_text_snippet,Verbatim snippet <=25 words.,string,,1.0.0
+raw_note,Factual note when snippet not sufficient.,string,,1.0.0
+coded_theme,Coded theme enum.,string,,1.0.0
+coded_subtheme,Coded subtheme enum.,string,,1.0.0
+sentiment,Sentiment enum.,string,pos|neg|neutral|mixed|na,1.0.0
+issue_type,Issue type enum.,string,product|process|support|na,1.0.0
+claim_type,Claim type enum.,string,material|carbon|eco_general|comfort|performance|other|na,1.0.0
+substantiation_status,Substantiation status enum.,string,substantiated|partially_substantiated|unsubstantiated|na,1.0.0
+risk_flag,Comma-separated risk flags enum list or na.,string,,1.0.0
+funnel_stage,Funnel stage enum.,string,awareness|consideration|conversion|retention|na,1.0.0
+intent_stage,Keyword intent stage enum.,string,informational|commercial|transactional|navigational|na,1.0.0
+confidence,high/medium/low + reason.,string,,1.0.0
+researcher_comment,Factual-only comment.,string,,1.0.0
+evidence_artifact_path,Relative path to artifact file in evidence/ folder.,string,,1.0.0
+artifact_type,artifact type (screenshot/html/pdf).,string,,1.0.0
+artifact_hash_sha256,SHA256 hash of artifact bytes.,string,,1.0.0
+codebook_version,Codebook version string.,string,,1.0.0

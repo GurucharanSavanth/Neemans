@@ -1,0 +1,9 @@
+EVD-000001
+source_url: https://neemans.com/products/the-urban-riffs-white
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Rs. 1,999 MRP Rs. 2,999 33% OFF
+
+raw_note:
+Product page pricing block shows sale price, MRP and discount.

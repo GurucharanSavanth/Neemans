@@ -1,0 +1,3 @@
+segment_id,segment_name,size_proxy,growth_proxy,accessibility,willingness_to_pay,ESG_fit,competitive_intensity,total_score,evidence_ids
+SEG-01,Urban office comfort (25-34),Similarweb age 25-34 largest; India traffic 95%,MoM traffic +11.73% (Similarweb),8,7,7,7,29,"EVD-000045,EVD-000043,EVD-000040,EVD-000090,EVD-000091,EVD-000092"
+SEG-02,Verified students,Program exists; no volume data,unknown,7,5,6,8,26,"EVD-000020,EVD-000021,EVD-000022"

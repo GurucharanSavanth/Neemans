@@ -1,0 +1,9 @@
+EVD-000021
+source_url: https://www.amazon.in/Neemans-Casual-Sneakers-Comfortable-Lightweight/dp/B0BYZZ22PP
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Fit 34 positive 8 negative
+
+raw_note:
+Amazon 'customers mention' breakdown on product page.

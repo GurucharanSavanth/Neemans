@@ -1,0 +1,2 @@
+evidence_id,domain,traffic_estimate_range,channel_mix,top_geos,engagement_metrics,competitor_domains,top_referring_sources,source_tool,methodology_notes,accessed_at_utc,collection_method,codebook_version
+EVD-000052,neemans.com,NOT_VERIFIED,NOT_VERIFIED,IN,"Avg Visit Duration: 00:00:53, Pages per Visit: 3.6, Bounce Rate: 18.75%","asianfootwears.com, birkenstock.in, shoptupperware.in",NOT_VERIFIED,Similarweb,Estimates based on Similarweb comparison data,2026-02-01T19:39:45Z,tool_dashboard_capture,1.0.0

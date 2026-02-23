@@ -1,0 +1,9 @@
+EVD-000014
+source_url: https://www.trustpilot.com/review/neemans.com
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Extremely Disappointed... "unsuccessful delivery" updates. No real human support.
+
+raw_note:
+Reviewer: Suraj Sangale (IN).

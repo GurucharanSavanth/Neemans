@@ -1,0 +1,17 @@
+evidence_id,dataset,coded_theme,coded_subtheme,sentiment,issue_type,funnel_stage,intent_stage,codebook_version
+EVD-000002,reviews,brand_trust,na,na,na,consideration,commercial,1.0.0
+EVD-000012,reviews,brand_trust,na,na,na,consideration,commercial,1.0.0
+EVD-000013,reviews,returns_refund,refund_delay,neg,support,retention,na,1.0.0
+EVD-000014,reviews,delivery,delivery_partner_issue,neg,support,retention,na,1.0.0
+EVD-000015,reviews,comfort,na,pos,product,retention,na,1.0.0
+EVD-000016,reviews,comfort,na,pos,product,retention,na,1.0.0
+EVD-000017,reviews,comfort,na,neg,product,retention,na,1.0.0
+EVD-000018,reviews,materials,na,pos,product,retention,na,1.0.0
+EVD-000019,reviews,style_design,na,na,product,consideration,commercial,1.0.0
+EVD-000020,reviews,comfort,na,na,product,consideration,commercial,1.0.0
+EVD-000021,reviews,sizing_fit,na,na,product,consideration,commercial,1.0.0
+EVD-000022,reviews,value_money,na,mixed,product,consideration,commercial,1.0.0
+EVD-000023,reddit,competitor_comparison,na,neutral,na,consideration,na,1.0.0
+EVD-000024,reddit,brand_trust,na,neutral,na,consideration,na,1.0.0
+EVD-000025,reddit,durability,na,mixed,product,consideration,na,1.0.0
+EVD-000026,reddit,style_design,na,neg,product,consideration,na,1.0.0

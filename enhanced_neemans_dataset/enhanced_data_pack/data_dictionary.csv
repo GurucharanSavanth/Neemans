@@ -1,0 +1,19 @@
+field_name,data_type,description,allowed_values,example,codebook_version
+evidence_id,string,Unique identifier for evidence datapoint,EVD-[category]-[number],EVD-P001,1.0.1
+dataset,enum,Primary dataset category,ads|trends|social_official|social_nonofficial|reddit|reviews|keywords|traffic|pricing|compliance|voc,pricing,1.0.1
+brand,string,Brand name,Free text,Neemans,1.0.1
+product_name,string,Product name,Free text,Wool Joggers,1.0.1
+price_inr,integer,Maximum Retail Price in INR,Positive integer,2999,1.0.1
+discount_percent,integer,Discount percentage,0-100,50,1.0.1
+discount_price_inr,integer,Final selling price after discount,Positive integer,1499,1.0.1
+rating,integer,Review rating,1-5,5,1.0.1
+sentiment,enum,Sentiment classification,pos|neg|neutral|mixed|na,pos,1.0.1
+coded_theme,enum,Primary theme category,comfort|durability|sizing_fit|delivery|returns_refund|value_money|price_discount|sustainability|materials|performance_walking|customer_support|brand_trust|competitor_comparison,comfort,1.0.1
+claim_type,enum,Type of sustainability claim,material|carbon|eco_general|comfort|performance|other|na,material,1.0.1
+substantiation_status,enum,Claim verification status,substantiated|partially_substantiated|unsubstantiated|na,substantiated,1.0.1
+risk_flag,enum,Risk indicator for claims,substantiation_missing|vague_claim|quantified_claim_no_method|policy_conflict_returns|na,quantified_claim_no_method,1.0.1
+metric_value,string,Numeric or text metric value,Free text or number,453000,1.0.1
+metric_unit,string,Unit of measurement,count|percent|inr|stars|etc,count,1.0.1
+source_url,string,URL of data source,Valid URL,https://neemans.com/,1.0.1
+accessed_at_utc,datetime,Timestamp when data collected,ISO 8601 format,2026-02-02T14:30:00Z,1.0.1
+codebook_version,string,Version of codebook used,Semantic version,1.0.1,1.0.1

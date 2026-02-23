@@ -1,0 +1,5 @@
+metric,agreement_rate,sample_size,notes,codebook_version
+coded_theme_agreement_rate,NA,0,Double-coding not performed - insufficient VoC volume,v1.0
+sentiment_agreement_rate,NA,0,Double-coding not performed - insufficient VoC volume,v1.0
+issue_type_agreement_rate,NA,0,Double-coding not performed - insufficient VoC volume,v1.0
+overall_coding_reliability,NA,0,Minimum 50 items required for inter-coder reliability testing; only 12 testimonials available,v1.0

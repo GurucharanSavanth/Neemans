@@ -1,0 +1,17 @@
+file_name,row_count,file_size_bytes,sha256,file_type,description,min_accessed_at_utc,max_accessed_at_utc
+database.csv,43,18654,6933f87be74ebc632bd29f159ac85de0ef63233b8474579183ec527f804612b1,data,Master evidence table with all datapoints,2026-02-02T12:30:00Z,2026-02-02T13:00:00Z
+research_log.csv,24,6575,8f1fd78f8778d0daa4678aa8c9abfe086402fc19ddf2749a5621ad4da6b36deb,methodology,Complete collection attempt log with failures,2026-02-02T12:00:00Z,2026-02-02T14:20:00Z
+data_dictionary.csv,35,4394,5331b16de324b0b4071d935beabdf53060370ccb09973905e9c26bf22846021e,metadata,Field definitions and data types,NA,NA
+controlled_vocabularies.csv,76,7622,fc25a1866173c618dc7f00f766768c0d74a1c696bf26364329609cfb99953c94,metadata,Enum value definitions and meanings,NA,NA
+schema.json,75,4890,21ffc9246ba7e82a4e4f8e57a6c354ab1b33b3e836aac0d89b4d33279b2002c0,metadata,JSON schema for validation,NA,NA
+validation_report.csv,15,1081,68439233d41d6dd068ac2c66d89cdcbbf3cbe6c71e5d6a1f9082b0d89c43fc28,quality,Schema validation results,NA,NA
+completeness_report.csv,15,1796,1d8afc84307c29df77243d7cb4a88a7640c959e4536a738ebb8b329821ad066e,quality,Gates assessment pass/fail,NA,NA
+duplicates_quarantine.csv,1,140,8ebd9c6ba7be8e970bf7834ad831f23333a45b5790e5ca91dc03280841979502,quality,Duplicate records (empty),NA,NA
+codebook_change_log.csv,2,245,397c7d6bcde7e89be995e537636792b183646735bb298b739b78121c79506c2d,versioning,Codebook version history,NA,NA
+evidence_index.csv,43,2661,1131cd923d257d7c1ed397997aef08202dc9d1db33bd6140c0482ce2d8fa2249,quality,Artifact tracking index,NA,NA
+coding_audit.csv,2,261,d1e6df2eb8c6f5c0e1e42039f1594b8416dfb007e631383cd79216a03e7f6948,quality,Double-coding audit (N/A),NA,NA
+coding_agreement_summary.csv,5,458,f5db1b07cd68e79e6d14c3b856ec3a1cc0ea56e800688d3b4c4efdc027a2d1ab,quality,Inter-coder reliability (N/A),NA,NA
+claim_contradictions.csv,5,1181,6baac407933630fd1b199ad73ea3ef9dc7da18707708e349b3549c772e80cc4d,analysis,Potential claim conflicts,NA,NA
+pricing_snapshot.csv,36,5717,2bd00ab274626002bfcab5f8f8b07a8e679eed488757c2467d7415724f862dba,data,Product pricing observations,2026-02-02T12:30:00Z,2026-02-02T12:30:00Z
+compliance_claims_substantiation.csv,29,10698,c7ca0d7ffa843ce1fea2265c59b3b38555bf9b0b5ce4d1e3acdb2b0a98fbdeec,data,Sustainability claims analysis,2026-02-02T12:45:00Z,2026-02-02T12:45:00Z
+README.txt,299,12998,e75716426c658b3eb07024def5597dc79bee1ce72b2997e61be094daa9ec97b5,documentation,Complete documentation and usage guide,NA,NA

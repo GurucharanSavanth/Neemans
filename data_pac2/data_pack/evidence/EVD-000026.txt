@@ -1,0 +1,9 @@
+EVD-000026
+source_url: https://www.reddit.com/r/SneakersIndia/comments/1jzp4a2/reviews_on_neemans_shoes/
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Ek aur stipe print kar da to shai hoga :(
+
+raw_note:
+subreddit=SneakersIndia | post_title=Reviews on Neeman’s shoes | created_at_relative=10mo ago

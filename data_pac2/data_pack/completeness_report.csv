@@ -1,0 +1,8 @@
+gate_name,threshold,actual,pass_fail,notes,codebook_version
+Ads,>=30 creatives across libraries,0,fail,All ad libraries inaccessible; see research_log STEP-001/002,1.0.0
+Official social,>=90-day coverage per channel,1,fail,Most channels inaccessible; see research_log STEP-004,1.0.0
+VoC (reviews+comments+reddit),>=300 total items,16,fail,Insufficient items; environment limits; see STEP-006/008,1.0.0
+Double-coded items,>=50 items,16,fail,Not enough VoC items available,1.0.0
+Trends,Worldwide+India competitor set + India keyword set,0,fail,Google Trends explore not extractable,1.0.0
+Traceability,"100% rows have evidence_id, source_url, accessed_at_utc",27/27,pass,,1.0.0
+Enums,0 invalid enum values,0,pass,,1.0.0

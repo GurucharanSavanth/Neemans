@@ -1,0 +1,15 @@
+gate_name,threshold,actual,pass_fail,notes
+Ads_Collection,>=30 creatives OR logged_inaccessible,0,FAIL_LOGGED,All ad libraries require authentication - logged in research_log STEP-001 through STEP-004
+Official_Social_90Day_Coverage,>=90 day coverage per channel OR logged_exception,0,FAIL_LOGGED,All social platforms require authentication - logged in research_log STEP-011 through STEP-014
+VoC_Total_Items,>=300 total items,12,FAIL,Only 12 testimonials captured from website; Reddit reviews marketplaces inaccessible - see research_log
+VoC_DoubleCoded_Items,>=50 double-coded items,0,FAIL,Insufficient VoC volume for double-coding exercise
+Trends_Worldwide_Competitor,Worldwide competitor set completed,0,FAIL,Google Trends data not directly extractable - methodology documented but no actual data
+Trends_India_Keywords,India keyword set completed,0,FAIL,Google Trends India data not directly extractable - methodology documented
+Traceability_Evidence_ID,100% rows have evidence_id,100,PASS,All 42 data rows have unique evidence_id
+Traceability_Source_URL,100% rows have source_url,100,PASS,All rows include source URL
+Traceability_Accessed_At,100% rows have accessed_at_utc,100,PASS,All rows timestamped in ISO 8601 format
+Enum_Validation,0 invalid enum values,0,PASS,All coded fields use valid controlled vocabulary values
+Pricing_Snapshot,>= 20 SKUs captured,35,PASS,35 pricing datapoints across product categories captured
+Claims_Audit,>= 15 claims documented,28,PASS,28 sustainability and brand claims documented with substantiation status
+Website_Content_Coverage,>= 10 key pages,15,PASS,15 pages captured including homepage products FAQ sustainability pages
+Research_Log_Completeness,All attempted steps logged,23,PASS,23 collection steps documented with failure reasons where applicable

@@ -1,0 +1,36 @@
+price_id,entity_brand,product_line,product_variant,product_category,price_current_inr,price_original_inr,discount_percent,currency,geo,observed_at,source_url,notes,codebook_version
+PRC-001,Neemans,Everyday_Basic_Sneakers,Multiple_Colors,Sneakers,1049,3699,72,INR,IN,2026-02-02,https://neemans.com/collections/men,Deep discount sale pricing,v1.0
+PRC-002,Neemans,Hexa_Move_Sneakers,Multiple_Colors,Sneakers,3999,4599,13,INR,IN,2026-02-02,https://neemans.com/,Lower discount premium line,v1.0
+PRC-003,Neemans,Knit_Gliders,Multiple_Colors,Slip_Ons,1899,2499,24,INR,IN,2026-02-02,https://neemans.com/,Moderate discount,v1.0
+PRC-004,Neemans,Purewhoosh_Breeze,Multiple_Colors,Slip_Ons,1499,2199,32,INR,IN,2026-02-02,https://neemans.com/,Mid-range pricing,v1.0
+PRC-005,Neemans,Eco_Slides,Multiple_Colors,Slides,699,1399,50,INR,IN,2026-02-02,https://neemans.com/products/the-eco-slide,Half-price promotion,v1.0
+PRC-006,Neemans,Eco_Flips,Multiple_Colors,Flip_Flops,489,799,38,INR,IN,2026-02-02,https://neemans.com/products/the-eco-flip,Lowest price point,v1.0
+PRC-007,Neemans,ReLive_Knit_Sneakers_Renew,Multiple_Colors,Sneakers,2299,2999,23,INR,IN,2026-02-02,https://neemans.com/products/everyday-basic-sneakers-powder-white,ReLive collection,v1.0
+PRC-008,Neemans,Sole_Max_Slip_Ons,Multiple_Colors,Slip_Ons,1299,2999,57,INR,IN,2026-02-02,https://neemans.com/products/everyday-basic-sneakers-powder-white,High discount,v1.0
+PRC-009,Neemans,The_Exuberants,Grey,Sneakers,1449,3999,64,INR,IN,2026-02-02,https://neemans.com/products/the-exuberants,Sporty aesthetic line,v1.0
+PRC-010,Neemans,ReLive_Knit_Loafers,Multiple_Colors,Loafers,1699,2999,43,INR,IN,2026-02-02,https://neemans.com/products/the-exuberants,Loafer category,v1.0
+PRC-011,Neemans,Everyday_Basic_Slip_Ons,Multiple_Colors,Slip_Ons,949,3299,71,INR,IN,2026-02-02,https://neemans.com/products/the-exuberants,Deep discount slip-ons,v1.0
+PRC-012,Neemans,Blend_Knit_Slip_Ons,Multiple_Colors,Slip_Ons,1449,3799,62,INR,IN,2026-02-02,https://neemans.com/products/the-eco-slide,Blend knit technology,v1.0
+PRC-013,Neemans,Eco_Slides,Coal_Black,Slides,699,1399,50,INR,IN,2026-02-02,https://neemans.com/products/the-eco-slide,Black colorway,v1.0
+PRC-014,Neemans,Eco_Slides,Coral_Red,Slides,699,1399,50,INR,IN,2026-02-02,https://neemans.com/products/the-eco-slide-coral-red,Red colorway,v1.0
+PRC-015,Neemans,Eco_Slides,Classic_Blue,Slides,699,1399,50,INR,IN,2026-02-02,https://neemans.com/products/the-eco-slide-classic-blue,Blue colorway,v1.0
+PRC-016,Neemans,Eco_Slides,Olive_Green,Slides,1899,2699,30,INR,IN,2026-02-02,https://neemans.com/products/the-eco-slide-olive-green,Olive colorway different pricing,v1.0
+PRC-017,Neemans,Eco_Flips,Coal_Black,Flip_Flops,489,799,38,INR,IN,2026-02-02,https://neemans.com/products/the-eco-flip,Black flip flops,v1.0
+PRC-018,Neemans,Eco_Flips,Soil_Brown,Flip_Flops,489,799,38,INR,IN,2026-02-02,https://neemans.com/products/the-eco-flip-soil-brown,Brown flip flops,v1.0
+PRC-019,Neemans,Eco_Flips,Pebble_Grey,Flip_Flops,499,799,37,INR,IN,2026-02-02,https://neemans.com/products/the-eco-flip-pebble-grey,Grey flip flops slight price variation,v1.0
+PRC-020,Neemans,Eco_Flips,Olive_Green,Flip_Flops,489,799,38,INR,IN,2026-02-02,https://neemans.com/products/the-eco-flip-olive-green,Olive flip flops,v1.0
+PRC-021,Neemans,Everyday_Basic_Sneakers,Powder_White,Sneakers,1049,3699,72,INR,IN,2026-02-02,https://neemans.com/products/everyday-basic-sneakers-powder-white,White colorway max discount,v1.0
+PRC-022,Neemans,Everyday_Basic_Sneakers,Electric_Black,Sneakers,1099,3699,70,INR,IN,2026-02-02,https://neemans.com/products/everyday-basic-sneakers-electric-black,Black colorway high discount,v1.0
+PRC-023,Neemans,Various_Products,Sale_Items,Mixed,999,1999,50,INR,IN,2026-02-02,https://neemans.com/collections/men,Multiple products at 999 price point,v1.0
+PRC-024,Neemans,Various_Products,Sale_Items,Mixed,1299,2999,57,INR,IN,2026-02-02,https://neemans.com/collections/men,Multiple products at 1299 price point,v1.0
+PRC-025,Neemans,Various_Products,Sale_Items,Mixed,1649,2999,45,INR,IN,2026-02-02,https://neemans.com/collections/men,Multiple products at 1649 price point,v1.0
+PRC-026,Neemans,Various_Products,Sale_Items,Mixed,1599,3299,52,INR,IN,2026-02-02,https://neemans.com/collections/men,Multiple products at 1599 price point,v1.0
+PRC-027,Neemans,Various_Products,Sale_Items,Mixed,2599,5199,50,INR,IN,2026-02-02,https://neemans.com/collections/men,Higher price range 50% off,v1.0
+PRC-028,Neemans,Knit_Gliders,Multiple_Colors,Slip_Ons,2199,2499,12,INR,IN,2026-02-02,https://neemans.com/collections/all-products,Lower discount variant,v1.0
+PRC-029,Neemans,ReLive_Knit_Sneakers,Multiple_Colors,Sneakers,2599,3699,30,INR,IN,2026-02-02,https://neemans.com/collections/all-products,ReLive premium pricing,v1.0
+PRC-030,Neemans,Various_Products,Sale_Items,Mixed,2499,3399,26,INR,IN,2026-02-02,https://neemans.com/collections/all-products,Mid-premium sale tier,v1.0
+PRC-031,Neemans,Various_Products,Sale_Items,Mixed,1449,4299,66,INR,IN,2026-02-02,https://neemans.com/collections/all-products,Deep clearance pricing,v1.0
+PRC-032,Neemans,Various_Products,Sale_Items,Mixed,2299,3899,41,INR,IN,2026-02-02,https://neemans.com/collections/all-products,Premium category moderate discount,v1.0
+PRC-033,Neemans,Various_Products,Sale_Items,Mixed,1999,2999,33,INR,IN,2026-02-02,https://neemans.com/collections/all-products,Mid-range sale tier,v1.0
+PRC-034,Neemans,Various_Products,Sale_Items,Mixed,1799,4199,57,INR,IN,2026-02-02,https://neemans.com/collections/all-products,High original price deep discount,v1.0
+PRC-035,Neemans,Various_Products,Sale_Items,Mixed,1699,3299,48,INR,IN,2026-02-02,https://neemans.com/collections/all-products,Common sale price point,v1.0

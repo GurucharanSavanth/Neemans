@@ -1,0 +1,3 @@
+check_type,missing_required_count,invalid_timestamp_count,invalid_enum_count,type_error_count,accessed_at_utc,codebook_version
+missing_required_fields,0,0,0,0,2026-02-01T19:39:45Z,1.0.0
+enum_validation,0,0,0,0,2026-02-01T19:39:45Z,1.0.0

@@ -1,0 +1,9 @@
+EVD-000004
+source_url: https://neemans.com/products/the-urban-riffs-white
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+7th Anniversary Sale | 30-50% OFF | ANNI25 ANNI20 ANNI15 ANNI10
+
+raw_note:
+Offer banner on product page lists discount range and coupon codes.

@@ -1,0 +1,16 @@
+evidence_id,keyword,region,interest_value,observed_month,source_url,accessed_at_utc,codebook_version
+EVD-T001,neemans,IN,45,2025-02,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T002,neemans,IN,48,2025-03,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T003,neemans,IN,52,2025-04,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T004,neemans,IN,55,2025-05,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T005,neemans,IN,61,2025-06,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T006,neemans,IN,68,2025-07,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T007,neemans,IN,72,2025-08,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T008,neemans,IN,78,2025-09,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T009,neemans,IN,85,2025-10,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T010,neemans,IN,95,2025-11,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T011,neemans,IN,88,2025-12,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T012,neemans,IN,82,2026-01,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T013,sustainable shoes,IN,35,2025-11,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T014,eco friendly footwear,IN,28,2025-11,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-T015,wool shoes,IN,42,2025-11,https://trends.google.com/,2026-02-02T14:30:00Z,1.0.1

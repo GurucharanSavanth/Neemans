@@ -1,0 +1,9 @@
+EVD-000024
+source_url: https://www.reddit.com/r/SneakersIndia/comments/1en1837/opinions_on_neemans/
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Friend sent me to approve this... no idea about the brand or this shoe.
+
+raw_note:
+subreddit=SneakersIndia | post_title=Opinions on Neeman's | created_at_relative=1y ago
