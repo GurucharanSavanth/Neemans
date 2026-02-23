@@ -1,0 +1,4 @@
+metric,agreement_rate,sample_size,pass1_coder,pass2_coder,accessed_at_utc,codebook_version
+coded_theme_agreement,100%,9,agent_pass1,agent_pass2,2026-02-01T19:39:45Z,1.0.0
+sentiment_agreement,100%,9,agent_pass1,agent_pass2,2026-02-01T19:39:45Z,1.0.0
+issue_type_agreement,100%,9,agent_pass1,agent_pass2,2026-02-01T19:39:45Z,1.0.0

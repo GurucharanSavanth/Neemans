@@ -1,0 +1,9 @@
+EVD-000010
+source_url: https://www.similarweb.com/website/birkenstock.in/vs/neemans.com/
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Marketing Channels: Direct 41.83%
+
+raw_note:
+Channel share percentages from Similarweb.

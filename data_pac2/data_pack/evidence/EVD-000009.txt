@@ -1,0 +1,9 @@
+EVD-000009
+source_url: https://www.similarweb.com/website/birkenstock.in/vs/neemans.com/
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Visits (Last 3 Months): 43.74K
+
+raw_note:
+K converted to numeric (43.74K -> 43740) as normalization.

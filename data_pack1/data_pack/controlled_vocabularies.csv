@@ -1,0 +1,76 @@
+vocabulary_name,code,definition,examples,notes,codebook_version
+dataset,ads,Advertising content from official ad libraries,Google Ads Transparency Meta Ad Library,Tier1 sources only,v1.0
+dataset,trends,Search trend data and keyword interest,Google Trends data,Time series and related queries,v1.0
+dataset,social_official,Official brand social media posts,Instagram Facebook LinkedIn YouTube posts,From verified brand accounts,v1.0
+dataset,social_nonofficial,User-generated content mentions,Influencer posts customer posts,Non-brand-controlled content,v1.0
+dataset,reddit,Reddit posts and comments,Posts submissions comments,Separate dataset for transparency,v1.0
+dataset,reviews,Product reviews from any platform,On-site reviews marketplace reviews,Customer feedback,v1.0
+dataset,keywords,Keyword research and SEO data,Search volumes rankings gaps,From SEO tools,v1.0
+dataset,traffic,Website traffic and analytics,Visits sources engagement,From analytics tools,v1.0
+dataset,pricing,Product pricing information,Current prices discounts,Snapshot at point in time,v1.0
+dataset,compliance,Claims policies substantiation,Sustainability claims return policies,Regulatory/ethical review,v1.0
+dataset,voc,Voice of customer testimonials,Customer testimonials feedback,Anecdotal customer feedback,v1.0
+sentiment,pos,Positive sentiment,Happy satisfied excited grateful,For reviews/comments,v1.0
+sentiment,neg,Negative sentiment,Unhappy disappointed frustrated,For reviews/comments,v1.0
+sentiment,neutral,Neutral sentiment,Factual question informational,No clear emotion,v1.0
+sentiment,mixed,Mixed sentiment,Positive and negative elements,Both present,v1.0
+sentiment,na,Not applicable,Pricing data specs,Not applicable to data type,v1.0
+coded_theme,comfort,Product comfort and feel,Cushioning softness wearability,Primary benefit claim,v1.0
+coded_theme,durability,Product longevity and build quality,Stitching sole wear lifespan,Quality indicator,v1.0
+coded_theme,sizing_fit,Size accuracy and fit,True to size tight loose width,Critical for online purchase,v1.0
+coded_theme,delivery,Shipping and logistics,Delivery time packaging damage,Post-purchase process,v1.0
+coded_theme,returns_refund,Return and refund experience,Exchange process refund delays,Post-purchase issue,v1.0
+coded_theme,value_money,Price-quality perception,Worth it affordable expensive,Value assessment,v1.0
+coded_theme,price_discount,Pricing and discounts,Sale prices offers deals,Promotional pricing,v1.0
+coded_theme,style_design,Aesthetic and design,Look appearance fashion,Visual appeal,v1.0
+coded_theme,sustainability,Environmental claims and impact,Eco-friendly recycled carbon,Green positioning,v1.0
+coded_theme,materials,Raw materials and composition,Wool PET bottles rubber,Material claims,v1.0
+coded_theme,performance_walking,Functional performance,Walking running daily use,Use case performance,v1.0
+coded_theme,office_wear,Office and formal use,Professional work setting,Context of use,v1.0
+coded_theme,travel_use,Travel and mobility,Airport commute lightweight,Portability,v1.0
+coded_theme,customer_support,Service and support quality,Response time helpfulness,Post-sale service,v1.0
+coded_theme,brand_trust,Brand credibility and trust,Reputation reliability,Brand perception,v1.0
+coded_theme,competitor_comparison,Comparison with other brands,Better than worse than similar to,Competitive context,v1.0
+coded_theme,other,Other themes not listed,Miscellaneous,Document in notes,v1.0
+coded_subtheme,deep_discount,Discount 50% or more,50%-72% off,High promotional intensity,v1.0
+coded_subtheme,moderate_discount,Discount 20-49%,20%-49% off,Standard promotional level,v1.0
+coded_subtheme,low_discount,Discount under 20%,0%-19% off,Minimal promotion,v1.0
+coded_subtheme,true_to_size,Fits as expected per size chart,Size 9 fits like size 9,Positive sizing,v1.0
+coded_subtheme,tight,Runs small or narrow,Size up needed,Sizing issue,v1.0
+coded_subtheme,loose,Runs large,Size down needed,Sizing issue,v1.0
+coded_subtheme,specific_material_claim,Named specific materials,Merino wool PET bottles,Concrete material,v1.0
+coded_subtheme,vague_eco,Generic environmental language,Eco-friendly green sustainable,Non-specific,v1.0
+coded_subtheme,carbon_claim,Carbon footprint related,Reduce carbon lower emissions,Climate impact,v1.0
+coded_subtheme,certification_claim,Reference to certifications,Certified partners standards,Third-party validation,v1.0
+coded_subtheme,recycled_material_claim,Recycled content claim,Recycled tyres PET,Waste reduction,v1.0
+coded_subtheme,recycling_process_claim,Manufacturing process description,Bottles to yarn chips to fabric,Process transparency,v1.0
+coded_subtheme,packaging_claim,Packaging sustainability,Recycled box minimal packaging,Packaging focus,v1.0
+coded_subtheme,long_wear_comfort,Comfort over extended wear,12 hours all day,Duration comfort,v1.0
+coded_subtheme,cushioning,Cushioning and padding,Cloud-like soft foam,Comfort technology,v1.0
+coded_subtheme,protective_build,Structural protection,Strong build protective,Safety feature,v1.0
+coded_subtheme,value_assessment,Overall value judgment,Worth money good deal,Price-quality ratio,v1.0
+coded_subtheme,price_perception,Price level perception,Expensive affordable high,Price positioning,v1.0
+coded_subtheme,build_quality,Construction quality,Sturdy well-made quality,Manufacturing quality,v1.0
+coded_subtheme,material_appreciation,Positive material feedback,Love recycled materials eco approach,Sustainability appreciation,v1.0
+coded_subtheme,long_term_satisfaction,Satisfaction over time,Still happy after months wear repeatedly,Retention indicator,v1.0
+coded_subtheme,occasion_suitability,Fit for specific occasions,Perfect for parties work events,Use case match,v1.0
+claim_type,material,Material composition claim,Made from X material,Concrete material,v1.0
+claim_type,carbon,Carbon or emissions claim,Reduce carbon footprint,Climate impact,v1.0
+claim_type,eco_general,General environmental claim,Sustainable eco-friendly,Broad environmental,v1.0
+claim_type,comfort,Comfort performance claim,Most comfortable all-day comfort,Comfort promise,v1.0
+claim_type,performance,Functional performance claim,Long-lasting durable,Performance attribute,v1.0
+claim_type,other,Other claim types,Various,Specify in notes,v1.0
+claim_type,na,Not applicable,Non-claim content,N/A,v1.0
+substantiation_status,substantiated,Clear evidence or proof provided,Certification link third-party report,Verified,v1.0
+substantiation_status,partially_substantiated,Some evidence but incomplete,Material listed but no certification,Partial proof,v1.0
+substantiation_status,unsubstantiated,No evidence provided,Claim made with no backup,No proof,v1.0
+substantiation_status,na,Not applicable,Non-claim content,N/A,v1.0
+risk_flag,substantiation_missing,No proof for claim,Claim without evidence,Compliance risk,v1.0
+risk_flag,vague_claim,Non-specific language,Eco-friendly without definition,Greenwashing risk,v1.0
+risk_flag,quantified_claim_no_method,Number without methodology,90% satisfied without source,Credibility risk,v1.0
+risk_flag,na,No risk identified,Factual content,N/A,v1.0
+collection_method,official_export,Downloaded from official source,CSV export API download,Direct official data,v1.0
+collection_method,api_pull,Retrieved via API,REST API GraphQL,Programmatic access,v1.0
+collection_method,manual_capture,Manual copy from source,Copy-paste screenshot,Human collection,v1.0
+collection_method,structured_sampling,Systematic sampling protocol,Every nth item stratified,Defined sampling,v1.0
+collection_method,tool_dashboard_capture,From analytics tool,SEMrush Similarweb,Tool-based,v1.0

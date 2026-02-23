@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "last_updated": "2026-02-02T14:30:00Z",
+  "tables": {
+    "database.csv": {
+      "description": "Master table containing all evidence datapoints",
+      "required_columns": [
+        "evidence_id",
+        "dataset",
+        "source_url",
+        "source_type",
+        "accessed_at_utc",
+        "codebook_version"
+      ],
+      "columns": {
+        "evidence_id": {"type": "string", "pattern": "^EVD-\\d{6}$", "required": true},
+        "dataset": {"type": "enum", "values": ["ads", "trends", "social_official", "social_nonofficial", "reddit", "reviews", "keywords", "traffic", "pricing", "compliance", "voc"], "required": true},
+        "framework_tag": {"type": "string", "required": false},
+        "insight_tag": {"type": "string", "required": false},
+        "metric_name": {"type": "string", "required": false},
+        "metric_value": {"type": "mixed", "required": false},
+        "metric_unit": {"type": "string", "required": false},
+        "entity_brand": {"type": "string", "required": false},
+        "entity_product_line": {"type": "string", "required": false},
+        "geo": {"type": "string", "required": false},
+        "platform": {"type": "string", "required": false},
+        "source_url": {"type": "string", "format": "url", "required": true},
+        "source_type": {"type": "enum", "values": ["Tier1", "Tier2", "Tier3"], "required": true},
+        "accessed_at_utc": {"type": "datetime", "format": "ISO8601", "required": true},
+        "observed_at": {"type": "date", "format": "YYYY-MM-DD", "required": false},
+        "collection_method": {"type": "enum", "values": ["official_export", "api_pull", "manual_capture", "structured_sampling", "tool_dashboard_capture"], "required": false},
+        "sample_method": {"type": "string", "required": false},
+        "sample_size": {"type": "integer", "required": false},
+        "raw_text_snippet": {"type": "string", "maxLength": 200, "required": false},
+        "coded_theme": {"type": "string", "required": false},
+        "coded_subtheme": {"type": "string", "required": false},
+        "sentiment": {"type": "enum", "values": ["pos", "neg", "neutral", "mixed", "na"], "required": false},
+        "issue_type": {"type": "enum", "values": ["product", "process", "support", "na"], "required": false},
+        "claim_type": {"type": "enum", "values": ["material", "carbon", "eco_general", "comfort", "performance", "other", "na"], "required": false},
+        "substantiation_status": {"type": "enum", "values": ["substantiated", "partially_substantiated", "unsubstantiated", "na"], "required": false},
+        "risk_flag": {"type": "string", "required": false},
+        "funnel_stage": {"type": "enum", "values": ["awareness", "consideration", "conversion", "retention", "na"], "required": false},
+        "intent_stage": {"type": "enum", "values": ["informational", "commercial", "transactional", "navigational", "na"], "required": false},
+        "confidence": {"type": "enum", "values": ["high", "medium", "low"], "required": false},
+        "researcher_comment": {"type": "string", "required": false},
+        "evidence_artifact_path": {"type": "string", "required": false},
+        "artifact_type": {"type": "enum", "values": ["screenshot", "html", "pdf", "na"], "required": false},
+        "artifact_hash_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$", "required": false},
+        "codebook_version": {"type": "string", "pattern": "^v\\d+\\.\\d+$", "required": true}
+      }
+    },
+    "research_log.csv": {
+      "description": "Complete log of all collection attempts with methodology",
+      "required_columns": ["step_id", "step_name", "method", "status", "accessed_at_utc"],
+      "columns": {
+        "step_id": {"type": "string", "pattern": "^STEP-\\d{3}$", "required": true},
+        "step_name": {"type": "string", "required": true},
+        "dataset": {"type": "string", "required": false},
+        "method": {"type": "string", "required": true},
+        "status": {"type": "enum", "values": ["completed", "partial", "failed"], "required": true},
+        "accessed_at_utc": {"type": "datetime", "format": "ISO8601", "required": true},
+        "failure_reason": {"type": "string", "required": false}
+      }
+    }
+  },
+  "enums": {
+    "dataset": ["ads", "trends", "social_official", "social_nonofficial", "reddit", "reviews", "keywords", "traffic", "pricing", "compliance", "voc"],
+    "sentiment": ["pos", "neg", "neutral", "mixed", "na"],
+    "source_type": ["Tier1", "Tier2", "Tier3"],
+    "collection_method": ["official_export", "api_pull", "manual_capture", "structured_sampling", "tool_dashboard_capture"],
+    "substantiation_status": ["substantiated", "partially_substantiated", "unsubstantiated", "na"],
+    "claim_type": ["material", "carbon", "eco_general", "comfort", "performance", "other", "na"],
+    "confidence": ["high", "medium", "low"]
+  }
+}

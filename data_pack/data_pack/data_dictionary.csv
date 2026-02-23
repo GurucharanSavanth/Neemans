@@ -1,0 +1,35 @@
+field_name,field_type,description,allowed_values,example,notes,codebook_version
+evidence_id,string,Unique identifier for each evidence datapoint,EVD-NNNNNN format,EVD-000001,Sequential numbering starting from 000001,v1.0
+dataset,enum,Category of data collection,ads|trends|social_official|social_nonofficial|reddit|reviews|keywords|traffic|pricing|compliance|voc,pricing,Use controlled vocabulary only,v1.0
+framework_tag,string,Optional framework or model label for categorization,Free text,product_pricing,No analysis just labeling,v1.0
+insight_tag,string,Short descriptor of insight category,Free text,discount_pattern,Factual descriptor not interpretation,v1.0
+metric_name,string,Name of the metric or observation,Free text,price_current,Standardized naming convention,v1.0
+metric_value,mixed,Numeric or text value of metric,Numeric or text,1049,Store numbers without currency symbols in this field,v1.0
+metric_unit,string,Unit of measurement,INR|USD|percent|count|text|na,INR,Use standard abbreviations,v1.0
+entity_brand,string,Brand name being measured,Neemans|Campus|Puma|Skechers|Bata|Woodland|Paragon|Red_Chief|Other,Neemans,Standardized brand names with underscores,v1.0
+entity_product_line,string,Specific product line or SKU,Free text,Everyday_Basic_Sneakers,Use underscores for multi-word names,v1.0
+geo,string,Geographic market,IN|Worldwide|US|UK etc,IN,ISO country codes preferred,v1.0
+platform,string,Platform or channel,neemans.com|Instagram|Facebook|YouTube|Reddit|Google|Amazon|Flipkart,neemans.com,Standardized platform names,v1.0
+source_url,string,Full URL of data source,Valid URL,https://neemans.com/,Must be accessible URL,v1.0
+source_type,enum,Quality tier of source,Tier1|Tier2|Tier3,Tier1,See source quality tiers in protocol,v1.0
+accessed_at_utc,datetime,UTC timestamp when data was collected,ISO 8601 format,2026-02-02T12:30:00Z,Must include timezone Z,v1.0
+observed_at,date,Date content was created/published if known,YYYY-MM-DD or datetime,2026-02-02,May be same as accessed_at if not determinable,v1.0
+collection_method,enum,Method used to collect data,official_export|api_pull|manual_capture|structured_sampling|tool_dashboard_capture,manual_capture,See methodology section,v1.0
+sample_method,string,Sampling approach if applicable,census|stratified|convenience|recency|relevance|testimonial_sample|na,census,Describe sampling rule,v1.0
+sample_size,integer,Number of items in sample or population,Integer,35,Use actual count,v1.0
+raw_text_snippet,string,Direct quote or observation max 25 words,Text max 25 words,Rs. 1049 Rs. 3699 72% Off,Preserve original text exactly,v1.0
+coded_theme,enum,Primary theme code,See coded_theme vocabulary,price_discount,Use controlled vocabulary,v1.0
+coded_subtheme,enum,Secondary theme refinement,See coded_subtheme vocabulary,deep_discount,Use controlled vocabulary,v1.0
+sentiment,enum,Sentiment classification,pos|neg|neutral|mixed|na,pos,Only for VoC data,v1.0
+issue_type,enum,Type of issue if applicable,product|process|support|na,na,For complaint/issue tracking,v1.0
+claim_type,enum,Type of claim made,material|carbon|eco_general|comfort|performance|other|na,material,For compliance tracking,v1.0
+substantiation_status,enum,Level of claim substantiation,substantiated|partially_substantiated|unsubstantiated|na,partially_substantiated,Based on evidence present,v1.0
+risk_flag,string,Comma-separated risk flags,See risk_flag vocabulary,substantiation_missing,Can be multiple flags comma-separated,v1.0
+funnel_stage,enum,Marketing funnel stage,awareness|consideration|conversion|retention|na,awareness,Functional categorization,v1.0
+intent_stage,enum,Search/keyword intent,informational|commercial|transactional|navigational|na,informational,For keyword/search data,v1.0
+confidence,enum,Confidence in data quality,high|medium|low,high,Researcher assessment,v1.0
+researcher_comment,string,Factual notes or context,Free text,Multiple products showing deep discounts,No interpretation just facts,v1.0
+evidence_artifact_path,string,Path to proof artifact if exists,File path,/data_pack/evidence/EVD-000001.png,Relative path,v1.0
+artifact_type,enum,Type of artifact,screenshot|html|pdf|na,screenshot,Standard file types,v1.0
+artifact_hash_sha256,string,SHA256 hash of artifact,64 character hex,abc123...,For integrity verification,v1.0
+codebook_version,string,Version of codebook used,v1.0 format,v1.0,Track codebook changes,v1.0

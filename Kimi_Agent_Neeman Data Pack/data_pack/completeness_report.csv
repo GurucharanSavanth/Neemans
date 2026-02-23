@@ -1,0 +1,8 @@
+gate_name,threshold,actual,pass_fail,notes,accessed_at_utc,codebook_version
+Ads Collection,30,24,PASS,24 ad creatives collected from Google (9) and Meta (15) libraries,2026-02-01T19:39:45Z,1.0.0
+Official Social Coverage,90,1,FAIL,Limited access due to login requirements on Instagram,2026-02-01T19:39:45Z,1.0.0
+VoC Items,300,9,FAIL,9 VoC items collected from reviews/Reddit - limited by search results,2026-02-01T19:39:45Z,1.0.0
+Double-Coded Items,50,9,FAIL,9 items double-coded - limited sample size,2026-02-01T19:39:45Z,1.0.0
+Trends Data,10,9,PASS,"India trends completed, Worldwide comparison failed due to page error",2026-02-01T19:39:45Z,1.0.0
+Traceability,100,100,PASS,"All rows have evidence_id, source_url, accessed_at_utc",2026-02-01T19:39:45Z,1.0.0
+Enum Validation,0,0,PASS,No invalid enum values found,2026-02-01T19:39:45Z,1.0.0

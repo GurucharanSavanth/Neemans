@@ -1,0 +1,11 @@
+step_id,action,target,status,result_summary,timestamp_utc,codebook_version
+STEP-001,traffic_analysis,neemans.com,success,Collected 1.42M monthly visits +11.73% MoM 19.26% bounce rate,2026-02-02T14:30:00Z,1.0.1
+STEP-002,seo_research,keyword_rankings,success,Identified 3900+ ranked keywords top-3 for brand terms,2026-02-02T14:30:00Z,1.0.1
+STEP-003,social_media_audit,instagram_linkedin_youtube,success,453K IG followers 36.6K LinkedIn 2058 posts,2026-02-02T14:30:00Z,1.0.1
+STEP-004,competitor_pricing,campus_puma_bata_skechers_woodland,success,Collected 40 competitor price points across 5 brands,2026-02-02T14:30:00Z,1.0.1
+STEP-005,product_catalog,neemans.com/collections,success,382+ mens 33+ womens products with pricing and discounts,2026-02-02T14:30:00Z,1.0.1
+STEP-006,review_collection,trustpilot_mouthshut_flipkart_amazon,success,Collected 56 reviews across 7 platforms,2026-02-02T14:30:00Z,1.0.1
+STEP-007,sustainability_verification,good_on_you_woolmark,success,Verified 3/5 rating Woolmark partnership validated,2026-02-02T14:30:00Z,1.0.1
+STEP-008,funding_research,tracxn_news_sources,success,Series B2 35.5Cr Dec 2025 439Cr valuation,2026-02-02T14:30:00Z,1.0.1
+STEP-009,financials_research,tracxn_company_reports,success,FY24 revenue 76.94Cr loss 29.23Cr,2026-02-02T14:30:00Z,1.0.1
+STEP-010,claims_audit,neemans.com/brand-impact,success,15 sustainability claims documented substantiation gaps noted,2026-02-02T14:30:00Z,1.0.1

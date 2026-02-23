@@ -1,0 +1,5 @@
+evidence_id,metric_name,metric_value,metric_unit,geo,platform,source_url,accessed_at_utc,codebook_version,raw_text_snippet,raw_note
+EVD-000008,global_rank,497293,rank,Worldwide,Similarweb,https://www.similarweb.com/website/birkenstock.in/vs/neemans.com/,2026-02-01T19:36:14+00:00,1.0.0,"Global Rank: 497,293",Similarweb 'vs' page shows global rank for neemans.com.
+EVD-000009,visits_last_3_months,43740,visits,Worldwide,Similarweb,https://www.similarweb.com/website/birkenstock.in/vs/neemans.com/,2026-02-01T19:36:14+00:00,1.0.0,Visits (Last 3 Months): 43.74K,K converted to numeric (43.74K -> 43740) as normalization.
+EVD-000010,channel_direct_share,41.83,percent,Worldwide,Similarweb,https://www.similarweb.com/website/birkenstock.in/vs/neemans.com/,2026-02-01T19:36:14+00:00,1.0.0,Marketing Channels: Direct 41.83%,Channel share percentages from Similarweb.
+EVD-000011,traffic_share_india,93.29,percent,IN,Similarweb,https://www.similarweb.com/website/birkenstock.in/vs/neemans.com/,2026-02-01T19:36:14+00:00,1.0.0,Traffic Share by Country: India 93.29%,Country share from Similarweb.

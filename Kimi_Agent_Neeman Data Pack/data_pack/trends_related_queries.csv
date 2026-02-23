@@ -1,0 +1,5 @@
+evidence_id,geo,keyword,related_query,query_type,interest_value,trend_direction,source_url,accessed_at_utc,codebook_version
+EVD-000030,IN,neemans,neemans cushers,rising,breakout,up,https://trends.google.com/trends/explore?geo=IN&q=neemans,2026-02-01T19:39:45Z,1.0.0
+EVD-000031,IN,neemans,neemans sandals,rising,+140%,up,https://trends.google.com/trends/explore?geo=IN&q=neemans,2026-02-01T19:39:45Z,1.0.0
+EVD-000032,IN,neemans,neemans private limited,rising,+110%,up,https://trends.google.com/trends/explore?geo=IN&q=neemans,2026-02-01T19:39:45Z,1.0.0
+EVD-000033,IN,neemans,sandals for men,rising,+100%,up,https://trends.google.com/trends/explore?geo=IN&q=neemans,2026-02-01T19:39:45Z,1.0.0

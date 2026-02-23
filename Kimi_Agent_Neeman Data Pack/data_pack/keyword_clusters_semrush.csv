@@ -1,0 +1,4 @@
+evidence_id,domain,keyword,search_volume,keyword_difficulty,cpc,intent_stage,cluster_name,position,source_tool,accessed_at_utc,collection_method,codebook_version
+EVD-000053,neemans.com,sustainable shoes,NOT_VERIFIED,NOT_VERIFIED,NOT_VERIFIED,commercial,sustainability,NOT_VERIFIED,Google Trends,2026-02-01T19:39:45Z,tool_dashboard_capture,1.0.0
+EVD-000054,neemans.com,eco friendly footwear,NOT_VERIFIED,NOT_VERIFIED,NOT_VERIFIED,commercial,sustainability,NOT_VERIFIED,Google Trends,2026-02-01T19:39:45Z,tool_dashboard_capture,1.0.0
+EVD-000055,neemans.com,neemans,NOT_VERIFIED,NOT_VERIFIED,NOT_VERIFIED,navigational,brand,NOT_VERIFIED,Google Trends,2026-02-01T19:39:45Z,tool_dashboard_capture,1.0.0

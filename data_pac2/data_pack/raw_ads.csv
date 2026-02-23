@@ -1,0 +1,1 @@
+evidence_id,dataset,platform,geo,source_url,source_type,accessed_at_utc,observed_at,collection_method,sample_method,sample_size,entity_brand,entity_product_line,metric_name,metric_value,metric_unit,raw_text_snippet,raw_note,codebook_version,evidence_artifact_path,artifact_type,artifact_hash_sha256

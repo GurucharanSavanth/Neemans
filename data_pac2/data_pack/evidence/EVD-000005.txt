@@ -1,0 +1,9 @@
+EVD-000005
+source_url: https://neemans.com/pages/brand-impact
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Total Plastic Bottles Recycled 3,200,000+
+
+raw_note:
+Metric shown on Brand Impact page.

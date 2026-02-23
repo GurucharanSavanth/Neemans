@@ -1,0 +1,9 @@
+evidence_id,claim_snippet,claim_location_url,claim_type,substantiation_link_present,proof_url,substantiation_status,risk_flag,confidence,accessed_at_utc,collection_method,codebook_version
+EVD-000035,3.2M+ Plastic bottles recycled,https://neemans.com/,eco_general,no,NOT_VERIFIED,partially_substantiated,quantified_claim_no_method,medium,2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000036,Proudly Made in India,https://neemans.com/,other,no,NOT_VERIFIED,na,na,high,2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000037,4M+ Happy Customers,https://neemans.com/,other,no,NOT_VERIFIED,na,na,medium,2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000038,Good for You & Better for the Planet - circularity and transparency,https://neemans.com/,eco_general,no,NOT_VERIFIED,partially_substantiated,vague_claim,medium,2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000039,"3200000+ Plastic bottles recycled, 7489400+ Plastic Bags avoided, 51737+ Kgs Tyres recycled",https://neemans.com/pages/brand-impact,eco_general,no,NOT_VERIFIED,partially_substantiated,quantified_claim_no_method,medium,2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000040,ReLive Tee is woven from 60% organic cotton and 40% recycled polyester,https://neemans.com/blogs/articles/why-is-neeman-s-making-apparel-here-s-why,material,no,NOT_VERIFIED,partially_substantiated,na,medium,2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000041,ReLive Polo is crafted using 100% GOTS-certified organic cotton,https://neemans.com/blogs/articles/why-is-neeman-s-making-apparel-here-s-why,material,yes,GOTS certification mentioned,substantiated,na,high,2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000042,ReLive apparel is carbon negative by 0.5 kgs - manufactured in facility running on solar and wind energy,https://neemans.com/blogs/articles/why-is-neeman-s-making-apparel-here-s-why,carbon,no,NOT_VERIFIED,partially_substantiated,quantified_claim_no_method,medium,2026-02-01T19:39:45Z,manual_capture,1.0.0

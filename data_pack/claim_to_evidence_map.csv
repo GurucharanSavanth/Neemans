@@ -1,0 +1,6 @@
+claim_id,report_section,claim_text,evidence_ids,confidence,notes
+CLM-001,Executive Summary,Neeman's is heavily promo-driven with multi-buy and deep SKU discounts on core lines.,"EVD-000001,EVD-000004,EVD-000031",medium,Promo depth validated on-site; ads not captured.
+CLM-002,Market & Competition,"Neeman's audience overlaps with Bata, Skechers and Campus, suggesting comfort/value cross-shopping.",EVD-000046,medium,Derived from Similarweb 'other visited sites'.
+CLM-003,STP,Neeman's has a formal student acquisition program via UNiDAYS offering extra 15% off.,"EVD-000020,EVD-000021,EVD-000022",high,Direct from Neeman's student discount page.
+CLM-004,Compliance,"Quantified eco claims (e.g., bottles recycled) should be substantiated per ASCI green-claims guidance effective Feb 15, 2024.","EVD-000002,EVD-000080",high,ASCI guideline applicability is general; claim appears on site.
+CLM-005,Product/Positioning,Merino wool positioning is strengthened by Woolmark partnership and a hero SKU with high review volume.,"EVD-000070,EVD-000032,EVD-000030",medium,Review count is proxy; sentiment not extracted.

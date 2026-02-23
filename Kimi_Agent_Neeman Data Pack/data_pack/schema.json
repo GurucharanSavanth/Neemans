@@ -1,0 +1,132 @@
+{
+  "version": "1.0.0",
+  "created_at": "2026-02-01T19:39:45Z",
+  "required_columns": [
+    "evidence_id",
+    "dataset",
+    "metric_name",
+    "entity_brand",
+    "platform",
+    "source_url",
+    "source_type",
+    "accessed_at_utc",
+    "collection_method",
+    "codebook_version"
+  ],
+  "enums": {
+    "dataset": [
+      "ads",
+      "trends",
+      "social_official",
+      "social_nonofficial",
+      "reddit",
+      "reviews",
+      "keywords",
+      "traffic",
+      "pricing",
+      "compliance"
+    ],
+    "sentiment": [
+      "pos",
+      "neg",
+      "neutral",
+      "mixed",
+      "na"
+    ],
+    "issue_type": [
+      "product",
+      "process",
+      "support",
+      "na"
+    ],
+    "funnel_stage": [
+      "awareness",
+      "consideration",
+      "conversion",
+      "retention",
+      "na"
+    ],
+    "intent_stage": [
+      "informational",
+      "commercial",
+      "transactional",
+      "navigational",
+      "na"
+    ],
+    "coded_theme": [
+      "comfort",
+      "durability",
+      "sizing_fit",
+      "delivery",
+      "returns_refund",
+      "value_money",
+      "price_discount",
+      "style_design",
+      "sustainability",
+      "materials",
+      "performance_walking",
+      "office_wear",
+      "travel_use",
+      "customer_support",
+      "brand_trust",
+      "competitor_comparison",
+      "influencer_ugc",
+      "other"
+    ],
+    "claim_type": [
+      "material",
+      "carbon",
+      "eco_general",
+      "comfort",
+      "performance",
+      "other",
+      "na"
+    ],
+    "substantiation_status": [
+      "substantiated",
+      "partially_substantiated",
+      "unsubstantiated",
+      "na"
+    ],
+    "risk_flag": [
+      "substantiation_missing",
+      "vague_claim",
+      "quantified_claim_no_method",
+      "before_after_no_context",
+      "misleading_comparison",
+      "no_disclosure_paid_partnership",
+      "inconsistent_claim_across_channels",
+      "policy_conflict_returns",
+      "pricing_opacity",
+      "data_privacy_unclear",
+      "na"
+    ],
+    "source_type": [
+      "Tier1",
+      "Tier2",
+      "Tier3"
+    ],
+    "confidence": [
+      "high",
+      "medium",
+      "low"
+    ],
+    "collection_method": [
+      "official_export",
+      "api_pull",
+      "manual_capture",
+      "structured_sampling",
+      "tool_dashboard_capture"
+    ],
+    "artifact_type": [
+      "screenshot",
+      "html",
+      "pdf"
+    ]
+  },
+  "validation_rules": {
+    "snippet_max_words": 25,
+    "timestamp_format": "ISO 8601",
+    "evidence_id_format": "EVD-XXXXXX"
+  }
+}

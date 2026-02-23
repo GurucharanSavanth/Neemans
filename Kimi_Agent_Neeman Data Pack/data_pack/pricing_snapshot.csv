@@ -1,0 +1,4 @@
+evidence_id,brand,product_name,sku,category,price_inr,discount_percent,discount_price_inr,currency,source_url,accessed_at_utc,collection_method,codebook_version
+EVD-000056,Neemans,Eco Flips : Coal Black,NOT_VERIFIED,Flip Flops,799,38,489,INR,https://neemans.com/products/the-eco-flip,2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000057,Neemans,The Exuberants,NOT_VERIFIED,Sneakers,1699,0,1699,INR,https://www.facebook.com/ads/library/,2026-02-01T19:39:45Z,manual_capture,1.0.0
+EVD-000058,Neemans,Tread Basics,NOT_VERIFIED,Sneakers,1099,0,1099,INR,https://www.facebook.com/ads/library/,2026-02-01T19:39:45Z,manual_capture,1.0.0

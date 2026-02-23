@@ -1,0 +1,118 @@
+field_name,code,description,data_type,codebook_version
+dataset,ads,Valid value for dataset,enum,1.0.0
+dataset,trends,Valid value for dataset,enum,1.0.0
+dataset,social_official,Valid value for dataset,enum,1.0.0
+dataset,social_nonofficial,Valid value for dataset,enum,1.0.0
+dataset,reddit,Valid value for dataset,enum,1.0.0
+dataset,reviews,Valid value for dataset,enum,1.0.0
+dataset,keywords,Valid value for dataset,enum,1.0.0
+dataset,traffic,Valid value for dataset,enum,1.0.0
+dataset,pricing,Valid value for dataset,enum,1.0.0
+dataset,compliance,Valid value for dataset,enum,1.0.0
+sentiment,pos,Valid value for sentiment,enum,1.0.0
+sentiment,neg,Valid value for sentiment,enum,1.0.0
+sentiment,neutral,Valid value for sentiment,enum,1.0.0
+sentiment,mixed,Valid value for sentiment,enum,1.0.0
+sentiment,na,Valid value for sentiment,enum,1.0.0
+issue_type,product,Valid value for issue_type,enum,1.0.0
+issue_type,process,Valid value for issue_type,enum,1.0.0
+issue_type,support,Valid value for issue_type,enum,1.0.0
+issue_type,na,Valid value for issue_type,enum,1.0.0
+funnel_stage,awareness,Valid value for funnel_stage,enum,1.0.0
+funnel_stage,consideration,Valid value for funnel_stage,enum,1.0.0
+funnel_stage,conversion,Valid value for funnel_stage,enum,1.0.0
+funnel_stage,retention,Valid value for funnel_stage,enum,1.0.0
+funnel_stage,na,Valid value for funnel_stage,enum,1.0.0
+intent_stage,informational,Valid value for intent_stage,enum,1.0.0
+intent_stage,commercial,Valid value for intent_stage,enum,1.0.0
+intent_stage,transactional,Valid value for intent_stage,enum,1.0.0
+intent_stage,navigational,Valid value for intent_stage,enum,1.0.0
+intent_stage,na,Valid value for intent_stage,enum,1.0.0
+coded_theme,comfort,Valid value for coded_theme,enum,1.0.0
+coded_theme,durability,Valid value for coded_theme,enum,1.0.0
+coded_theme,sizing_fit,Valid value for coded_theme,enum,1.0.0
+coded_theme,delivery,Valid value for coded_theme,enum,1.0.0
+coded_theme,returns_refund,Valid value for coded_theme,enum,1.0.0
+coded_theme,value_money,Valid value for coded_theme,enum,1.0.0
+coded_theme,price_discount,Valid value for coded_theme,enum,1.0.0
+coded_theme,style_design,Valid value for coded_theme,enum,1.0.0
+coded_theme,sustainability,Valid value for coded_theme,enum,1.0.0
+coded_theme,materials,Valid value for coded_theme,enum,1.0.0
+coded_theme,performance_walking,Valid value for coded_theme,enum,1.0.0
+coded_theme,office_wear,Valid value for coded_theme,enum,1.0.0
+coded_theme,travel_use,Valid value for coded_theme,enum,1.0.0
+coded_theme,customer_support,Valid value for coded_theme,enum,1.0.0
+coded_theme,brand_trust,Valid value for coded_theme,enum,1.0.0
+coded_theme,competitor_comparison,Valid value for coded_theme,enum,1.0.0
+coded_theme,influencer_ugc,Valid value for coded_theme,enum,1.0.0
+coded_theme,other,Valid value for coded_theme,enum,1.0.0
+claim_type,material,Valid value for claim_type,enum,1.0.0
+claim_type,carbon,Valid value for claim_type,enum,1.0.0
+claim_type,eco_general,Valid value for claim_type,enum,1.0.0
+claim_type,comfort,Valid value for claim_type,enum,1.0.0
+claim_type,performance,Valid value for claim_type,enum,1.0.0
+claim_type,other,Valid value for claim_type,enum,1.0.0
+claim_type,na,Valid value for claim_type,enum,1.0.0
+substantiation_status,substantiated,Valid value for substantiation_status,enum,1.0.0
+substantiation_status,partially_substantiated,Valid value for substantiation_status,enum,1.0.0
+substantiation_status,unsubstantiated,Valid value for substantiation_status,enum,1.0.0
+substantiation_status,na,Valid value for substantiation_status,enum,1.0.0
+risk_flag,substantiation_missing,Valid value for risk_flag,enum,1.0.0
+risk_flag,vague_claim,Valid value for risk_flag,enum,1.0.0
+risk_flag,quantified_claim_no_method,Valid value for risk_flag,enum,1.0.0
+risk_flag,before_after_no_context,Valid value for risk_flag,enum,1.0.0
+risk_flag,misleading_comparison,Valid value for risk_flag,enum,1.0.0
+risk_flag,no_disclosure_paid_partnership,Valid value for risk_flag,enum,1.0.0
+risk_flag,inconsistent_claim_across_channels,Valid value for risk_flag,enum,1.0.0
+risk_flag,policy_conflict_returns,Valid value for risk_flag,enum,1.0.0
+risk_flag,pricing_opacity,Valid value for risk_flag,enum,1.0.0
+risk_flag,data_privacy_unclear,Valid value for risk_flag,enum,1.0.0
+risk_flag,na,Valid value for risk_flag,enum,1.0.0
+source_type,Tier1,Valid value for source_type,enum,1.0.0
+source_type,Tier2,Valid value for source_type,enum,1.0.0
+source_type,Tier3,Valid value for source_type,enum,1.0.0
+confidence,high,Valid value for confidence,enum,1.0.0
+confidence,medium,Valid value for confidence,enum,1.0.0
+confidence,low,Valid value for confidence,enum,1.0.0
+collection_method,official_export,Valid value for collection_method,enum,1.0.0
+collection_method,api_pull,Valid value for collection_method,enum,1.0.0
+collection_method,manual_capture,Valid value for collection_method,enum,1.0.0
+collection_method,structured_sampling,Valid value for collection_method,enum,1.0.0
+collection_method,tool_dashboard_capture,Valid value for collection_method,enum,1.0.0
+artifact_type,screenshot,Valid value for artifact_type,enum,1.0.0
+artifact_type,html,Valid value for artifact_type,enum,1.0.0
+artifact_type,pdf,Valid value for artifact_type,enum,1.0.0
+evidence_id,N/A,Unique identifier EVD-XXXXXX,string,1.0.0
+dataset,N/A,Dataset category,enum,1.0.0
+framework_tag,N/A,"Label only, no analysis",string,1.0.0
+insight_tag,N/A,Insight classification,string,1.0.0
+metric_name,N/A,Name of metric collected,string,1.0.0
+metric_value,N/A,Numeric or text value,string,1.0.0
+metric_unit,N/A,Unit of measurement,string,1.0.0
+entity_brand,N/A,Brand name,string,1.0.0
+entity_product_line,N/A,Product line/category,string,1.0.0
+geo,N/A,Geography code,string,1.0.0
+platform,N/A,Source platform,string,1.0.0
+source_url,N/A,Original source URL,string,1.0.0
+source_type,N/A,Tier1/Tier2/Tier3,enum,1.0.0
+accessed_at_utc,N/A,ISO 8601 timestamp,datetime,1.0.0
+observed_at,N/A,Date from content,date,1.0.0
+collection_method,N/A,How data was collected,enum,1.0.0
+sample_method,N/A,Sampling approach used,string,1.0.0
+sample_size,N/A,Number of items sampled,integer,1.0.0
+raw_text_snippet,N/A,<=25 words from source,string,1.0.0
+coded_theme,N/A,Standardized theme code,enum,1.0.0
+coded_subtheme,N/A,Sub-theme classification,string,1.0.0
+sentiment,N/A,Sentiment classification,enum,1.0.0
+issue_type,N/A,Issue category,enum,1.0.0
+claim_type,N/A,Type of claim made,enum,1.0.0
+substantiation_status,N/A,Evidence of substantiation,enum,1.0.0
+risk_flag,N/A,Risk indicators,enum,1.0.0
+funnel_stage,N/A,Marketing funnel stage,enum,1.0.0
+intent_stage,N/A,Search intent stage,enum,1.0.0
+confidence,N/A,high/medium/low,enum,1.0.0
+researcher_comment,N/A,Factual notes only,string,1.0.0
+evidence_artifact_path,N/A,Path to proof file,string,1.0.0
+artifact_type,N/A,screenshot/html/pdf,enum,1.0.0
+artifact_hash_sha256,N/A,SHA256 hash of artifact,string,1.0.0
+codebook_version,N/A,Version of codebook used,string,1.0.0

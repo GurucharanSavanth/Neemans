@@ -1,0 +1,9 @@
+EVD-000003
+source_url: https://neemans.com/products/the-urban-riffs-white
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+3.2M+ plastic bottles recycled
+
+raw_note:
+Claim displayed near product header; no substantiation link observed on page section captured.

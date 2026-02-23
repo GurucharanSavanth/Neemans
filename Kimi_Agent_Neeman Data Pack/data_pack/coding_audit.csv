@@ -1,0 +1,19 @@
+evidence_id,coder_pass,coded_theme,coded_subtheme,sentiment,issue_type,notes,accessed_at_utc,codebook_version
+EVD-000043,pass1,comfort,lightweight,pos,na,Positive review about comfort,2026-02-01T19:39:45Z,1.0.0
+EVD-000044,pass1,durability,sole_wear,neg,product,Sole peeled off quickly,2026-02-01T19:39:45Z,1.0.0
+EVD-000045,pass1,value_money,na,neg,product,High price poor quality,2026-02-01T19:39:45Z,1.0.0
+EVD-000046,pass1,durability,stitching,neg,product,"Strap came out, pasting poor",2026-02-01T19:39:45Z,1.0.0
+EVD-000047,pass1,value_money,na,neg,process,No return policy only exchange,2026-02-01T19:39:45Z,1.0.0
+EVD-000048,pass1,customer_support,na,neg,support,No customer service response,2026-02-01T19:39:45Z,1.0.0
+EVD-000049,pass1,comfort,na,pos,na,Ultra-lightweight comfortable,2026-02-01T19:39:45Z,1.0.0
+EVD-000050,pass1,comfort,na,pos,na,Good cushioning for neuropathy,2026-02-01T19:39:45Z,1.0.0
+EVD-000051,pass1,value_money,na,pos,na,Good quality value for money,2026-02-01T19:39:45Z,1.0.0
+EVD-000043,pass2,comfort,lightweight,pos,na,Positive review about comfort,2026-02-01T19:39:45Z,1.0.0
+EVD-000044,pass2,durability,sole_wear,neg,product,Sole peeled off quickly,2026-02-01T19:39:45Z,1.0.0
+EVD-000045,pass2,value_money,na,neg,product,High price poor quality,2026-02-01T19:39:45Z,1.0.0
+EVD-000046,pass2,durability,stitching,neg,product,"Strap came out, pasting poor",2026-02-01T19:39:45Z,1.0.0
+EVD-000047,pass2,value_money,na,neg,process,No return policy only exchange,2026-02-01T19:39:45Z,1.0.0
+EVD-000048,pass2,customer_support,na,neg,support,No customer service response,2026-02-01T19:39:45Z,1.0.0
+EVD-000049,pass2,comfort,na,pos,na,Ultra-lightweight comfortable,2026-02-01T19:39:45Z,1.0.0
+EVD-000050,pass2,comfort,na,pos,na,Good cushioning for neuropathy,2026-02-01T19:39:45Z,1.0.0
+EVD-000051,pass2,value_money,na,pos,na,Good quality value for money,2026-02-01T19:39:45Z,1.0.0

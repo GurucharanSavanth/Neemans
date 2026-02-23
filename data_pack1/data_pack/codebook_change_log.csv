@@ -1,0 +1,2 @@
+timestamp_utc,old_version,new_version,change_type,field_affected,change_description,reason
+2026-02-02T14:30:00Z,none,v1.0,initial_creation,all,Initial codebook creation with all controlled vocabularies,First version for Neemans research project

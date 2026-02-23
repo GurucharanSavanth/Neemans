@@ -1,0 +1,12 @@
+evidence_id,platform,metric_name,metric_value,observed_at,source_url,accessed_at_utc,codebook_version
+EVD-S001,Instagram,followers,453000,2026-02,https://www.instagram.com/neemansofficial/,2026-02-02T14:30:00Z,1.0.1
+EVD-S002,Instagram,total_posts,2058,2026-02,https://www.instagram.com/neemansofficial/,2026-02-02T14:30:00Z,1.0.1
+EVD-S003,Instagram,engagement_rate_pct,0.05,2026-02,https://hypeauditor.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-S004,Instagram,avg_likes_per_post,212,2026-02,https://hypeauditor.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-S005,Instagram,avg_comments_per_post,11,2026-02,https://hypeauditor.com/,2026-02-02T14:30:00Z,1.0.1
+EVD-S006,LinkedIn,followers,36667,2026-02,https://in.linkedin.com/company/neemans,2026-02-02T14:30:00Z,1.0.1
+EVD-S007,LinkedIn,employee_count,163-171,2026-02,https://in.linkedin.com/company/neemans,2026-02-02T14:30:00Z,1.0.1
+EVD-S008,LinkedIn,glassdoor_rating,4.5,2026-02,https://www.glassdoor.com/Reviews/Neeman-s-Reviews,2026-02-02T14:30:00Z,1.0.1
+EVD-S009,YouTube,subscribers,9480,2026-02,https://www.youtube.com/@neemans,2026-02-02T14:30:00Z,1.0.1
+EVD-S010,Twitter,followers,4220,2026-02,https://twitter.com/NeemansOfficial,2026-02-02T14:30:00Z,1.0.1
+EVD-S011,Facebook,page_likes,67490,2026-02,https://www.facebook.com/neemansofficial,2026-02-02T14:30:00Z,1.0.1

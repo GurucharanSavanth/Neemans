@@ -1,0 +1,9 @@
+EVD-000025
+source_url: https://www.reddit.com/r/SneakersIndia/comments/1en1837/opinions_on_neemans/
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Didn't much like the quality except the insole is soft.
+
+raw_note:
+subreddit=SneakersIndia | post_title=Opinions on Neeman's | created_at_relative=1y ago

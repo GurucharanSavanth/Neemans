@@ -1,0 +1,9 @@
+EVD-000027
+source_url: https://www.woodlandworldwide.com/product/men-olive-black-solid-lace-ups-SGC0S3035992A?dtsrc=web
+accessed_at_utc: 2026-02-01T19:36:14+00:00
+
+raw_text_snippet:
+Price: ₹2,229 MRP: ₹2,499 (11% OFF)
+
+raw_note:
+Pricing snippet from publicly indexed product page.

@@ -1,0 +1,5 @@
+evidence_id,raw_text_snippet,platform,source_url,geo,claim_type,substantiation_status,risk_flag,coded_theme,coded_subtheme,codebook_version
+EVD-000003,3.2M+ plastic bottles recycled,Neeman's website,https://neemans.com/products/the-urban-riffs-white,IN,eco_general,unsubstantiated,"quantified_claim_no_method,substantiation_missing",sustainability,quantified_claim_no_method,1.0.0
+EVD-000005,"Total Plastic Bottles Recycled 3,200,000+",Neeman's website,https://neemans.com/pages/brand-impact,IN,material,unsubstantiated,"quantified_claim_no_method,substantiation_missing",sustainability,specific_material_claim,1.0.0
+EVD-000006,"Reduced Carbon Footprint by 7,489,400+",Neeman's website,https://neemans.com/pages/brand-impact,IN,carbon,unsubstantiated,"quantified_claim_no_method,substantiation_missing",sustainability,carbon_claim,1.0.0
+EVD-000007,"Used PET bottles are collected, cleaned... converted into yarn... recycled tyre chips in the outsoles",Neeman's website,https://neemans.com/pages/faq,IN,material,partially_substantiated,na,sustainability,specific_material_claim,1.0.0
